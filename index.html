@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đề Thi Cuối Kì - Tiếng Việt Thực Hành</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Nunito:wght@400;600;700&display=swap');
+
+        :root {
+            --primary-color: #2c3e50; /* Xanh đen học thuật */
+            --secondary-color: #34495e;
+            --accent-color: #c0392b; /* Đỏ đô điểm nhấn */
+            --bg-color: #f4f6f8; 
+            --card-bg: #ffffff;
+            --text-color: #333333;
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            font-size: 18px;
+        }
+
+        .header-container {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px double var(--primary-color);
+        }
+
+        h1 {
+            font-family: 'Lora', serif;
+            color: var(--primary-color);
+            font-size: 2.2em;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .exam-info {
+            font-size: 1.1em;
+            font-weight: 600;
+            color: var(--accent-color);
+        }
+
+        .intro-box {
+            background-color: #fff9c4;
+            border-left: 6px solid #fbc02d;
+            padding: 15px 20px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            font-size: 1em;
+            text-align: justify;
+        }
+
+        /* Khung từng phần thi */
+        .section-title {
+            font-family: 'Lora', serif;
+            color: var(--primary-color);
+            font-size: 1.4em;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            background-color: #ecf0f1;
+            padding: 10px 15px;
+            border-left: 5px solid var(--primary-color);
+        }
+
+        .question-box {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            border: 1px solid #e0e0e0;
+        }
+
+        .question-text {
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        .content-text {
+            font-style: italic;
+            color: #444;
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-left: 3px solid #95a5a6;
+            margin-bottom: 15px;
+            line-height: 1.7;
+        }
+
+        /* Nút đáp án */
+        .solution-btn {
+            background-color: #e74c3c;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            font-family: 'Nunito', sans-serif;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        .solution-btn:hover {
+            background-color: #c0392b;
+        }
+
+        .solution-btn:after {
+            content: '\25BC';
+        }
+
+        .solution-btn.active:after {
+            content: '\25B2';
+        }
+
+        /* Khung đáp án */
+        .solution-panel {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out;
+            background-color: #fdf2e9;
+            border-radius: 0 0 5px 5px;
+            margin-top: 2px;
+        }
+
+        .solution-content {
+            padding: 20px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .solution-content p {
+            margin-top: 0;
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+
+        .keyword {
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        .correct-text {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        ul {
+            margin-top: 5px;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-container">
+        <h1>Đề Thi Cuối Kì</h1>
+        <h2>Môn: Tiếng Việt Thực Hành</h2>
+        <div class="exam-info">Thời gian làm bài: 90 phút (Không kể thời gian chép đề)</div>
+    </div>
+
+    <div class="intro-box">
+        ⏳ <strong>Lời khuyên:</strong> Bạn hãy tự chuẩn bị giấy bút, căn đúng 90 phút để tự làm bài một cách nghiêm túc. Chỉ nhấp vào nút <strong>"Xem đáp án gợi ý"</strong> sau khi bạn đã tự mình đưa ra câu trả lời nhé! Chúc bạn làm bài thật tốt!
+    </div>
+
+    <div class="section-title">Phần I: Rèn luyện về từ và câu (3.0 điểm)</div>
+
+    <div class="question-box">
+        <div class="question-text">Câu 1 (1.5 điểm): Xác định và sửa lỗi dùng từ (sai về ngữ nghĩa, phong cách) trong các câu sau:</div>
+        <ol type="a">
+            <li>Nhiều bạn trẻ hiện nay tỏ thái độ bàng quang trước những vấn đề bức thiết của xã hội.</li>
+            <li>Anh ấy đã thẳng thắn trình bày những yếu điểm của dự án để cả nhóm cùng tìm cách khắc phục.</li>
+            <li>Trong buổi lễ trang trọng này, chúng tôi xin được bộc lộ lòng biết ơn sâu sắc đến các vị khách quý.</li>
+        </ol>
+        
+        <button class="solution-btn">Xem đáp án gợi ý Câu 1</button>
+        <div class="solution-panel">
+            <div class="solution-content">
+                <p><span class="keyword">a. Lỗi sai:</span> "bàng quang" (chỉ một bộ phận cơ thể).</p>
+                <p>➔ <span class="correct-text">Sửa lại:</span> "bàng quan" (có nghĩa là thờ ơ, đứng ngoài cuộc, không quan tâm).</p>
+                <hr>
+                <p><span class="keyword">b. Lỗi sai:</span> "yếu điểm" (nghĩa gốc Hán Việt là điểm quan trọng nhất, mấu chốt nhất).</p>
+                <p>➔ <span class="correct-text">Sửa lại:</span> "điểm yếu" hoặc "nhược điểm" (nghĩa là chỗ còn thiếu sót, chưa tốt).</p>
+                <hr>
+                <p><span class="keyword">c. Lỗi sai:</span> "bộc lộ" (thường dùng để chỉ sự bộc lộ cảm xúc, tâm tư một cách tự nhiên, cá nhân, không phù hợp với văn cảnh giao tiếp trang trọng).</p>
+                <p>➔ <span class="correct-text">Sửa lại:</span> "bày tỏ" (phù hợp với sắc thái trang trọng, lịch sự).</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="question-box">
+        <div class="question-text">Câu 2 (1.5 điểm): Xác định nguyên nhân sai và sửa lại các câu sau cho đúng ngữ pháp:</div>
+        <ol type="a">
+            <li>Qua tác phẩm "Chí Phèo" của Nam Cao đã cho ta thấy bi kịch tha hóa của người nông dân trước Cách mạng.</li>
+            <li>Dù hoàn cảnh gia đình vô cùng khó khăn, nhưng Lan vẫn không ngừng nỗ lực học tập, nên cô ấy đã xuất sắc giành được học bổng toàn phần.</li>
+        </ol>
+
+        <button class="solution-btn">Xem đáp án gợi ý Câu 2</button>
+        <div class="solution-panel">
+            <div class="solution-content">
+                <p><span class="keyword">a. Nguyên nhân sai:</span> Lỗi thiếu Chủ ngữ. Từ "Qua" biến cụm danh từ phía sau thành Trạng ngữ, khiến câu văn chỉ có Trạng ngữ và Vị ngữ ("đã cho ta thấy...").</p>
+                <p><span class="correct-text">Cách sửa 1 (Bỏ quan hệ từ):</span> Tác phẩm "Chí Phèo" của Nam Cao / đã cho ta thấy bi kịch tha hóa của người nông dân...</p>
+                <p><span class="correct-text">Cách sửa 2 (Thêm chủ ngữ):</span> Qua tác phẩm "Chí Phèo" của Nam Cao, <strong>chúng ta</strong> / thấy được bi kịch tha hóa của người nông dân...</p>
+                <hr>
+                <p><span class="keyword">b. Nguyên nhân sai:</span> Lỗi lạm dụng, thừa thãi quan hệ từ (Dù... nhưng... nên...) gây lủng củng, đứt gãy logic và tạo thành câu ghép thiếu thành phần chuẩn xác.</p>
+                <p><span class="correct-text">Cách sửa 1 (Dùng cặp quan hệ từ Dù - vẫn):</span> Dù hoàn cảnh gia đình vô cùng khó khăn, Lan vẫn không ngừng nỗ lực học tập và xuất sắc giành được học bổng toàn phần.</p>
+                <p><span class="correct-text">Cách sửa 2 (Tách câu):</span> Hoàn cảnh gia đình vô cùng khó khăn nhưng Lan vẫn không ngừng nỗ lực học tập. Nhờ vậy, cô ấy đã xuất sắc giành được học bổng toàn phần.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-title">Phần II: Rèn luyện về đoạn văn (3.0 điểm)</div>
+
+    <div class="question-box">
+        <div class="question-text">Câu 3 (3.0 điểm): Đọc đoạn văn sau và thực hiện các yêu cầu bên dưới:</div>
+        <div class="content-text">
+            "Lòng thấu cảm là chiếc chìa khóa vạn năng để con người mở cửa những trái tim đang khép kín. Khi biết đặt mình vào vị trí của người khác, ta sẽ thấu hiểu được những nỗi đau và góc khuất mà họ đang âm thầm chịu đựng, từ đó tránh buông ra những phán xét sắc lạnh. Hơn thế nữa, sự thấu cảm giúp con người xích lại gần nhau hơn, phá bỏ đi những bức tường của sự vô cảm và định kiến trong một xã hội ngày càng đề cao cá nhân. Không chỉ cứu rỗi người nhận, thấu cảm còn thanh lọc tâm hồn của chính người cho đi, giúp họ tìm thấy sự bình yên thực sự. Có thể nói, nuôi dưỡng lòng thấu cảm chính là gieo mầm cho một cuộc sống nhân văn, tử tế và tốt đẹp hơn."
+        </div>
+        <p><strong>Yêu cầu:</strong><br>
+        a) Xác định cấu trúc của đoạn văn trên (Diễn dịch, Quy nạp, hay Tổng - phân - hợp). (1.0 điểm)<br>
+        b) Phân tích ngắn gọn cấu trúc đó dựa trên nội dung đoạn văn. (2.0 điểm)</p>
+
+        <button class="solution-btn">Xem đáp án gợi ý Câu 3</button>
+        <div class="solution-panel">
+            <div class="solution-content">
+                <p><span class="keyword">a) Xác định cấu trúc:</span> Đoạn văn được viết theo cấu trúc <strong>Tổng – Phân – Hợp</strong>.</p>
+                <p><span class="keyword">b) Phân tích cấu trúc:</span></p>
+                <ul>
+                    <li><strong>Phần Tổng (Câu mở đoạn):</strong> <em>"Lòng thấu cảm là chiếc chìa khóa vạn năng để con người mở cửa những trái tim đang khép kín."</em> ➔ Nêu khái quát luận điểm: Vai trò mở mở tâm hồn và kết nối của lòng thấu cảm.</li>
+                    <li><strong>Phần Phân (Các câu thân đoạn):</strong> Tác giả sử dụng phép liệt kê và lập luận để làm rõ luận điểm khái quát, chứng minh lợi ích của sự thấu cảm qua 3 khía cạnh:
+                        <ul>
+                            <li>Hiểu nỗi đau người khác để ngừng phán xét.</li>
+                            <li>Xóa bỏ vô cảm, định kiến xã hội.</li>
+                            <li>Thanh lọc và mang lại bình yên cho chính bản thân người cho đi.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Phần Hợp (Câu kết đoạn):</strong> <em>"Có thể nói, nuôi dưỡng lòng thấu cảm chính là gieo mầm cho một cuộc sống nhân văn, tử tế và tốt đẹp hơn."</em> ➔ Tổng hợp, chốt lại vấn đề và nâng tầm ý nghĩa của lòng thấu cảm đối với toàn xã hội.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-title">Phần III: Viết văn bản nghị luận xã hội (4.0 điểm)</div>
+
+    <div class="question-box">
+        <div class="question-text">Câu 4 (4.0 điểm): Viết văn bản</div>
+        <p>Trong nhịp sống hối hả và sự bùng nổ của mạng xã hội hiện nay, con người dường như dễ dàng buông những lời phán xét tổn thương người khác qua màn hình hơn là dành cho nhau sự cảm thông. </p>
+        <p>Anh/chị hãy viết một bài văn nghị luận xã hội (khoảng 500 - 600 chữ) trình bày suy nghĩ của mình về chủ đề: <strong>"Sự thấu cảm và trách nhiệm ngôn từ trên không gian mạng"</strong>.</p>
+        <p><em>* Yêu cầu tích hợp: Bài viết phải đảm bảo tính liên kết về nội dung và hình thức, không mắc lỗi chính tả, lỗi dùng từ; bài viết có sử dụng ít nhất một đoạn văn theo cấu trúc Tổng - Phân - Hợp hoặc Quy nạp.</em></p>
+          
+        <button class="solution-btn">Xem Dàn ý gợi ý Câu 4</button>
+        <div class="solution-panel">
+            <div class="solution-content">
+                <p><span class="keyword">ĐÁP ÁN VÀ TIÊU CHÍ CHẤM ĐIỂM</span></p>
+                <p><strong>1. Yêu cầu về hình thức và kỹ năng (1.0 điểm)</strong></p>
+                <ul>
+                    <li>Đảm bảo cấu trúc bài văn nghị luận 3 phần rõ ràng (Mở - Thân - Kết).</li>
+                    <li>Văn phong mạch lạc, lập luận chặt chẽ, <strong>đảm bảo tính liên kết (dùng từ nối, lặp từ, thế từ)</strong>.</li>
+                    <li>Không mắc lỗi chính tả, lỗi dùng từ, câu văn chuẩn ngữ pháp.</li>
+                    <li>Có xây dựng rõ đoạn văn theo cấu trúc được yêu cầu (Tổng - Phân - Hợp hoặc Quy nạp).</li>
+                </ul>
+                
+                <p><strong>2. Yêu cầu về nội dung (3.0 điểm) - DÀN Ý THAM KHẢO:</strong></p>
+                <ul>
+                    <li><span class="correct-text">Mở bài:</span>
+                        <ul>
+                            <li>Dẫn dắt bối cảnh: Sự phát triển vũ bão của mạng xã hội (MXH) mang con người lại gần nhau về mặt khoảng cách vật lý nhưng lại đẩy xa nhau về mặt tâm hồn.</li>
+                            <li>Nêu vấn đề nghị luận: Nạn bạo lực ngôn từ và sự vắng bóng của lòng thấu cảm trên MXH; khẳng định tầm quan trọng của trách nhiệm ngôn từ.</li>
+                        </ul>
+                    </li>
+                    <li><span class="correct-text">Thân bài:</span>
+                        <ul>
+                            <li><strong>Giải thích:</strong> "Thấu cảm" là khả năng đặt mình vào vị trí của người khác để hiểu nỗi đau của họ. "Trách nhiệm ngôn từ trên không gian mạng" là ý thức kiểm soát những bình luận, phát ngôn của mình trước khi gõ phím.</li>
+                            <li><strong>Bàn luận - Phân tích thực trạng:</strong> 
+                                <ul>
+                                    <li>Ẩn danh sau bàn phím, con người dễ dàng bộc lộ bản năng, buông lời cay độc, phán xét một cá nhân (cyberbullying) chỉ dựa trên thông tin một chiều.</li>
+                                    <li>Hậu quả: Lời nói sát thương có thể đẩy nạn nhân đến bước đường cùng (trầm cảm, tự sát). "Vết thương do dao kiếm có thể lành, nhưng vết thương do lời nói đôi khi rỉ máu cả đời".</li>
+                                </ul>
+                            </li>
+                            <li><strong>Bàn luận - Giá trị của sự thấu cảm:</strong>
+                                <ul>
+                                    <li>Sự thấu cảm như một "bộ lọc" để ta chậm lại một nhịp trước khi bình luận ác ý.</li>
+                                    <li>Trách nhiệm ngôn từ kiến tạo một không gian mạng văn minh, lan tỏa năng lượng tích cực, dùng mạng xã hội để bảo vệ kẻ yếu thay vì chà đạp họ.</li>
+                                </ul>
+                            </li>
+                            <li><strong>Mở rộng, lật lại vấn đề:</strong> Thấu cảm không đồng nghĩa với việc bao che cho cái xấu, cái ác. Ta vẫn cần lên tiếng phê phán, nhưng bằng ngôn từ có văn hóa, xây dựng, mang tính đóng góp chứ không phải thóa mạ.</li>
+                        </ul>
+                    </li>
+                    <li><span class="correct-text">Kết bài:</span>
+                        <ul>
+                            <li>Khẳng định lại vấn đề: Sức mạnh của ngôn từ là vô hình nhưng hậu quả là hữu hình.</li>
+                            <li>Liên hệ bản thân: Bài học về việc cẩn trọng trong từng cú click chuột; tu tâm, dưỡng tính, nuôi dưỡng lòng từ bi và sự thấu cảm ngay cả trong thế giới ảo.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <button class="solution-btn" style="background-color: #2980b9; margin-top: 15px;">Xem Bài văn mẫu tham khảo</button>
+        <div class="solution-panel">
+            <div class="solution-content" style="border-left-color: #2980b9; background-color: #eaf2f8;">
+                <p style="text-align: center; font-weight: bold; font-size: 1.2em; color: #2c3e50; margin-bottom: 20px;">
+                    SỰ THẤU CẢM VÀ TRÁCH NHIỆM NGÔN TỪ TRÊN KHÔNG GIAN MẠNG
+                </p>
+                <p>Trong nhịp sống hối hả và sự bùng nổ của kỷ nguyên công nghệ, mạng xã hội đã trở thành một phần không thể thiếu của con người. Tuy nhiên, nghịch lý thay, khi khoảng cách địa lý được thu hẹp bởi những cú click chuột, khoảng cách tâm hồn dường như lại đang bị nới rộng ra. Đứng trước màn hình vô tri, con người ta dễ dàng buông những lời phán xét tổn thương người khác hơn là dành cho nhau sự cảm thông. Điều này đặt ra một vấn đề nhức nhối đòi hỏi mỗi chúng ta phải nhìn nhận lại: Sự thấu cảm và trách nhiệm ngôn từ trên không gian mạng.</p>
+                
+                <p>Thấu cảm không đơn thuần chỉ là sự thương xót bề ngoài, mà là khả năng "đặt mình vào đôi giày của người khác" để hiểu tận cùng những nỗi đau, những góc khuất mà họ đang trải qua. Đi liền với đó, "trách nhiệm ngôn từ" chính là ý thức kiểm soát phát ngôn, cẩn trọng đánh giá sức nặng và tác động từ những bình luận của mình trước khi công khai lên mạng xã hội. Hai yếu tố này tưởng chừng độc lập nhưng lại gắn kết chặt chẽ, tạo thành chiếc mỏ neo giữ cho nhân tính không bị cuốn trôi trong thế giới ảo.</p>
+                
+                <div style="background-color: #d6eaf8; padding: 15px; border-radius: 8px; margin: 15px 0;">
+                    <p style="margin: 0; font-style: italic;">(Đoạn văn dưới đây được viết theo cấu trúc <strong>Tổng - Phân - Hợp</strong>):</p>
+                    <p style="margin-top: 5px;"><strong>[TỔNG]</strong> Thực trạng đáng buồn hiện nay là mạng xã hội đang dần trở thành một "tòa án" vô hình, nơi sự thấu cảm bị lấn át hoàn toàn bởi những đòn bạo lực ngôn từ. <strong>[PHÂN]</strong> Tận dụng sự ẩn danh sau bàn phím, nhiều người tự cho mình quyền được mạt sát, công kích một cá nhân xa lạ chỉ dựa trên những thông tin giật gân, một chiều chưa hề được kiểm chứng. Họ vô tư buông lời miệt thị ngoại hình, chế giễu xuất thân hoặc chà đạp lên sai lầm của người khác mà không hề bận tâm đến sự đớn đau của người tiếp nhận. Vết thương do dao kiếm có thể lành lặn theo thời gian, nhưng di chứng do lời nói cay độc để lại lại vô cùng tàn khốc; nó dồn ép nạn nhân vào chân tường của sự bế tắc, trầm cảm và đôi khi là chọn cách tự tước đoạt sinh mạng. <strong>[HỢP]</strong> Rõ ràng, sự vắng bóng của lòng thấu cảm và thái độ vô trách nhiệm với ngôn từ đang biến không gian mạng thành một môi trường độc hại, tước đoạt đi quyền được sống bình yên của con người.</p>
+                </div>
+                
+                <p>Chính trong bối cảnh hỗn mang ấy, sự thấu cảm đóng vai trò như một "bộ lọc" diệu kỳ ngăn chặn những tổn thương không đáng có. Khi biết đồng cảm, ta sẽ biết "chậm lại một nhịp" trước khi gõ phím, tự hỏi xem lời nói này có giúp ích gì cho vấn đề hay chỉ gieo rắc thêm oán hận. Đương nhiên, có trách nhiệm với ngôn từ không đồng nghĩa với việc chúng ta phải im lặng, bao che cho cái xấu. Ta vẫn có quyền lên tiếng phê phán, nhưng sự phê phán ấy phải dựa trên nền tảng của văn hóa, mang tính chất xây dựng để con người ta tốt lên thay vì nhằm mục đích thóa mạ và vùi dập đồng loại.</p>
+
+                <p>Tóm lại, sức mạnh của ngôn từ là vô hình nhưng hậu quả mang lại luôn là hữu hình. Không gian mạng dẫu là thế giới ảo, nhưng những tổn thương và giọt nước mắt nó tạo ra là hoàn toàn có thật. Mỗi cá nhân hãy tự trang bị cho mình lòng thấu cảm và sự tử tế để sử dụng mạng xã hội một cách thông minh, biến nó thành nơi lan tỏa yêu thương thay vì vũ khí sát thương tàn nhẫn.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        var acc = document.getElementsByClassName("solution-btn");
+        var i;
+
+        for (i = 0; i < acc.length; i++) {
+            acc[i].addEventListener("click", function() {
+                this.classList.toggle("active");
+                var panel = this.nextElementSibling;
+                if (panel.style.maxHeight) {
+                    panel.style.maxHeight = null;
+                } else {
+                    panel.style.maxHeight = panel.scrollHeight + "px";
+                } 
+            });
+        }
+    </script>
+</body>
+</html>
